@@ -1,4 +1,4 @@
-# Hullafrakció
+# [Hullafrakció](https://hullafrakcio.hu/)
 
 Kooperatív zombitúlélés az Országházban. Asztali Chrome vagy Edge és WebGPU szükséges.
 
